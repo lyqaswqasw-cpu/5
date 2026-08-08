@@ -1,0 +1,6 @@
+{
+  "name": "Loop",
+  "description": "تطبيق تواصل اجتماعي بنفسجي فاخر لمشاركة الفيديوهات والقصص والمحادثات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

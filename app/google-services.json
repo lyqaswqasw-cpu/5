@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1086925703932",
+    "project_id": "alijj-4254e",
+    "storage_bucket": "alijj-4254e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1086925703932:android:d816c3203ac70f4104e579",
+        "android_client_info": {
+          "package_name": "com.loop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxAfErdSR-7jpFHqG1zKZEK-96-Aa3ecQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
